@@ -16,6 +16,17 @@ router.beforeEach((to, from) => {
 
     return new Promise((resolve) => {
         panel.value.addEventListener('transitionend', resolve, {once: true});
+        
+        // creates a fallback in case transitionend does not fire
+        const finish = () => {
+            clearTimeout(fallback);
+
+            panel.value.removeEventListener('transitionend', finish);
+
+            resolve();
+        }
+
+        const fallback = setTimeout(finish, 500);
         panel.value.classList.add('animate-center');
     });
 });
