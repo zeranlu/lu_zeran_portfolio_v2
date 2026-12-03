@@ -15,7 +15,6 @@ router.beforeEach((to, from) => {
     if (from.matched.length === 0) return;
 
     return new Promise((resolve) => {
-        panel.value.addEventListener('transitionend', resolve, {once: true});
         
         // creates a fallback in case transitionend does not fire
         const finish = () => {
