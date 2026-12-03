@@ -27,6 +27,9 @@ router.beforeEach((to, from) => {
         }
 
         const fallback = setTimeout(finish, 500);
+
+        // waits for the transition to finish before resolving the promise
+        panel.value.addEventListener('transitionend', finish, {once: true});
         panel.value.classList.add('animate-center');
     });
 });
