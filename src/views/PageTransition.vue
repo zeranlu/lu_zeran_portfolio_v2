@@ -15,7 +15,23 @@ router.beforeEach((to, from) => {
     if (from.matched.length === 0) return;
 
     return new Promise((resolve) => {
-        panel.value.addEventListener('transitionend', resolve, {once: true});
+        
+        // creates a fallback in case transitionend does not fire
+        const finish = () => {
+            clearTimeout(fallback);
+
+            panel.value.removeEventListener('transitionend', finish);
+
+            resolve();
+        }
+
+        const fallback = setTimeout(finish, 500);
+
+        // waits for the transition to finish before resolving the promise
+        panel.value.addEventListener('transitionend', finish, {once: true});
+
+        // removes and resets animation classes to trigger the transition
+        panel.value.classList.remove('animate-out');
         panel.value.classList.add('animate-center');
     });
 });
