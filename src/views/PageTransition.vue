@@ -30,6 +30,9 @@ router.beforeEach((to, from) => {
 
         // waits for the transition to finish before resolving the promise
         panel.value.addEventListener('transitionend', finish, {once: true});
+
+        // removes and resets animation classes to trigger the transition
+        panel.value.classList.remove('animate-out');
         panel.value.classList.add('animate-center');
     });
 });
