@@ -1,7 +1,7 @@
 import { gsap } from 'gsap';
 
 export function useAppearingElementsParents() {
-    document.querySelectorAll('.appearing-element-parent').forEach((parentWrapper) => {
+    document.querySelectorAll('.appearing-element-parent-wrapper').forEach((parentWrapper) => {
         gsap.from(parentWrapper.querySelectorAll('.appearing-element-parent'), {
             opacity: 0,
             x: -20,
