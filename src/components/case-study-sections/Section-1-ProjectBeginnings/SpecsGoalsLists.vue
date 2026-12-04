@@ -4,7 +4,7 @@
             <h4 class="case-study-h4">Project Specs</h4>
 
             <ul class="case-study-list-ul">
-                <li class="case-study-list-li"
+                <li class="case-study-list-li appearing-element"
                     v-for="spec in caseStudyInfo.specs"
                     :key="spec.proj_spec_id">
                     <button class="case-study-button"
@@ -23,7 +23,7 @@
             <h4 class="case-study-h4">Personal Goals</h4>
 
             <ul class="case-study-list-ul">
-                <li class="case-study-list-li"
+                <li class="case-study-list-li appearing-element"
                     v-for="goal in caseStudyInfo.goals"
                     :key="goal.personal_goal_id">
                     <button class="case-study-button"
