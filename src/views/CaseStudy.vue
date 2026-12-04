@@ -131,6 +131,7 @@
 
             await nextTick()
             runParallax()
+            useAppearingElements()
 
         } catch (err) {
             console.error('Error during fetch:', err)
@@ -143,7 +144,6 @@
 
     onMounted(async () => {
         await getCaseStudyInfo()
-        useAppearingElements()
     })
 </script>
 
