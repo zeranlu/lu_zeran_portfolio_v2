@@ -9,5 +9,6 @@ export function useAppearingElements() {
             duration: 0.6,
             ease: "power2.out"
         });
+        stagger: 0.2
     });
 }
