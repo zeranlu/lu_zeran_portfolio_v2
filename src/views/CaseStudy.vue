@@ -76,6 +76,8 @@
     import { useRoute } from 'vue-router'
     // import BreakPoints from '@/components/case-studies-page/BreakPoints.vue'
     import { useParallax } from '@/composables/useParallax'
+    // IMPORTING ANIMATIONS
+    import { useAppearingElements } from '@/composables/case-study-animations/useAppearingElements'
 
     // IMPORTING CASE STUDY COMPONENTS
     import ProjectBeginnings from '@/components/case-study-sections/Section-1-ProjectBeginnings/ProjectBeginnings.vue'
@@ -129,6 +131,7 @@
 
             await nextTick()
             runParallax()
+            useAppearingElements()
 
         } catch (err) {
             console.error('Error during fetch:', err)
@@ -139,8 +142,8 @@
         }
     }
 
-    onMounted(() => {
-        getCaseStudyInfo()
+    onMounted(async () => {
+        await getCaseStudyInfo()
     })
 </script>
 
