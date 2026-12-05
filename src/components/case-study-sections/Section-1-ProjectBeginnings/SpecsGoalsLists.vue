@@ -1,9 +1,9 @@
 <template>
-    <div class="case-study-content-con grid-con">
-        <div class="case-study-content-wrapper col-span-full m-col-span-3 l-col-span-6 appearing-element-parent-wrapper">
+    <div class="case-study-content-con appearing-element-parent-wrapper grid-con">
+        <div class="case-study-content-wrapper appearing-element-parent col-span-full m-col-span-3 l-col-span-6">
             <h4 class="case-study-h4">Project Specs</h4>
 
-            <ul class="case-study-list-ul appearing-element-parent">
+            <ul class="case-study-list-ul">
                 <li class="case-study-list-li appearing-element"
                     v-for="spec in caseStudyInfo.specs"
                     :key="spec.proj_spec_id">
@@ -19,10 +19,10 @@
             </ul>
         </div>
 
-        <div class="case-study-content-wrapper col-span-full m-col-span-3 l-col-span-6 appearing-element-parent-wrapper">
+        <div class="case-study-content-wrapper appearing-element-parent col-span-full m-col-span-3 l-col-span-6">
             <h4 class="case-study-h4">Personal Goals</h4>
 
-            <ul class="case-study-list-ul appearing-element-parent">
+            <ul class="case-study-list-ul">
                 <li class="case-study-list-li appearing-element"
                     v-for="goal in caseStudyInfo.goals"
                     :key="goal.personal_goal_id">
