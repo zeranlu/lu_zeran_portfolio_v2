@@ -4,8 +4,8 @@ import { gsap } from 'gsap';
 export function useAppearingElements() {
     const tl = gsap.timeline();
 
-    document.querySelectorAll('.appearing-element-parent').forEach((parentElement) => {
-        tl.from(parentElement.querySelectorAll('.appearing-element'), {
+    document.querySelectorAll('.appearing-element-parent').forEach((elementParent) => {
+        tl.from(elementParent.querySelectorAll('.appearing-element'), {
             opacity: 0,
             y: 20,
             duration: 0.6,
