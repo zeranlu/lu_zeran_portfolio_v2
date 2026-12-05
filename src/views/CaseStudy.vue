@@ -78,6 +78,7 @@
     import { useParallax } from '@/composables/useParallax'
     // IMPORTING ANIMATIONS
     import { useAppearingElements } from '@/composables/case-study-animations/useAppearingElements'
+    import { useAppearingElementsParents } from '@/composables/case-study-animations/useAppearingElementsParents'
 
     // IMPORTING CASE STUDY COMPONENTS
     import ProjectBeginnings from '@/components/case-study-sections/Section-1-ProjectBeginnings/ProjectBeginnings.vue'
@@ -131,6 +132,7 @@
 
             await nextTick()
             runParallax()
+            useAppearingElementsParents()
             useAppearingElements()
 
         } catch (err) {
