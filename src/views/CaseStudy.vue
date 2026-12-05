@@ -77,8 +77,7 @@
     // import BreakPoints from '@/components/case-studies-page/BreakPoints.vue'
     import { useParallax } from '@/composables/useParallax'
     // IMPORTING ANIMATIONS
-    import { useAppearingElements } from '@/composables/case-study-animations/useAppearingElements'
-    import { useAppearingElementsParents } from '@/composables/case-study-animations/useAppearingElementsParents'
+    import { useCaseStudyAnimationTimeline } from '@/composables/case-study-animations/useCaseStudyAnimationTimeline'
 
     // IMPORTING CASE STUDY COMPONENTS
     import ProjectBeginnings from '@/components/case-study-sections/Section-1-ProjectBeginnings/ProjectBeginnings.vue'
@@ -132,8 +131,7 @@
 
             await nextTick()
             runParallax()
-            useAppearingElementsParents()
-            useAppearingElements()
+            useCaseStudyAnimationTimeline()
 
         } catch (err) {
             console.error('Error during fetch:', err)
