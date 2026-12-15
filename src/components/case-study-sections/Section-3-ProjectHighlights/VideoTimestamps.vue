@@ -1,20 +1,20 @@
 <template>
-    <div class="case-study-content-con grid-con">
-        <div class="case-study-content-wrapper s-col-span-4 m-col-span-3 l-col-span-8">
+    <div class="case-study-content-con grid-con appearing-element-parent-wrapper">
+        <div class="case-study-content-wrapper s-col-span-4 m-col-span-3 l-col-span-8 appearing-element-parent">
             <YouTubeEmbed
-                class="youTubeEmbed-con"
+                class="youTubeEmbed-con appearing-element"
                 ref="youTubeEmbedRef"
                 :youTubeVideoId="caseStudyInfo.proj_video_id"
                 :youTubeTitle="`Youtube video of ${caseStudyInfo.proj_name}`">
             </YouTubeEmbed>
         </div>
-        <div class="case-study-content-wrapper s-col-span-4 m-col-span-3 l-col-span-4">
+        <div class="case-study-content-wrapper s-col-span-4 m-col-span-3 l-col-span-4 appearing-element-parent">
             <div class="video-chapters-con">
                 <div class="video-chapters-wrapper">
                     <h5>Project Highlights for {{ caseStudyInfo.proj_name }}</h5>
 
                     <ul class="case-study-list-ul">
-                        <li class="case-study-list-li"
+                        <li class="case-study-list-li appearing-element"
                             v-for="highlight in caseStudyInfo.highlights"
                             :key="highlight.proj_highlight_id">
                             <button class="case-study-button"

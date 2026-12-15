@@ -1,11 +1,11 @@
 <template>
-    <div class="case-study-content-con grid-con">
-        <div class="case-study-content-wrapper col-span-full">
+    <div class="case-study-content-con grid-con appearing-element-parent-wrapper">
+        <div class="case-study-content-wrapper col-span-full appearing-element-parent">
 
             <h4 class="case-study-h4">Project Inspirations</h4>
 
             <ul class="case-study-list-ul grid-con">
-                <li class="case-study-list-li col-span-1 m-col-span-2 l-col-span-3"
+                <li class="case-study-list-li col-span-1 m-col-span-2 l-col-span-3 appearing-element"
                     v-for="reference in caseStudyInfo.references"
                     :key="reference.proj_reference_id">
                     <button class="case-study-button"
