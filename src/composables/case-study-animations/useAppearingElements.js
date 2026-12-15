@@ -1,10 +1,10 @@
 import { onMounted, onUnmounted } from 'vue';
 import { gsap } from 'gsap';
 
-export function useAppearingElements() {
+export function useAppearingElements(section) {
     const tl = gsap.timeline();
 
-    document.querySelectorAll('.appearing-element-parent').forEach((elementParent) => {
+    section.querySelectorAll('.appearing-element-parent').forEach((elementParent) => {
         tl.from(elementParent.querySelectorAll('.appearing-element'), {
             opacity: 0,
             y: 20,
