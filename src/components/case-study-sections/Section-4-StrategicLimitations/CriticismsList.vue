@@ -1,13 +1,13 @@
 <template>
-    <div class="case-study-content-wrapper s-col-span-4 m-col-span-3 l-col-span-6">
+    <div class="case-study-content-wrapper s-col-span-4 m-col-span-3 l-col-span-6 appearing-element-parent">
         <h4 class="case-study-h4">Project Criticism</h4>
         
-        <div>
+        <div class="appearing-element">
             <p>{{ caseStudyInfo.retrospective.proj_personal_review }}</p>
         </div>
             
         <ul class="case-study-list-ul">
-            <li class="case-study-list-li"
+            <li class="case-study-list-li appearing-element"
                 v-for="criticism in caseStudyInfo.criticisms"
                 :key="criticism.proj_criticism_id">
                 <button class="case-study-button"
