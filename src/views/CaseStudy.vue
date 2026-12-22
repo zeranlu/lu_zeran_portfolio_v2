@@ -77,6 +77,7 @@
     // import BreakPoints from '@/components/case-studies-page/BreakPoints.vue'
     import { useParallax } from '@/composables/useParallax'
     // IMPORTING ANIMATIONS
+    import { ScrollTrigger } from 'gsap/ScrollTrigger'
     import { useCaseStudyAnimationTimeline } from '@/composables/case-study-animations/useCaseStudyAnimationTimeline'
 
     // IMPORTING CASE STUDY COMPONENTS
