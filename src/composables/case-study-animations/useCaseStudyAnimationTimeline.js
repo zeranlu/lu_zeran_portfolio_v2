@@ -14,5 +14,4 @@ export function useCaseStudyAnimationTimeline() {
     tl.add(useAppearingElementsParents());
     tl.add(useAppearingElements());
 
-    return tl;
 }
