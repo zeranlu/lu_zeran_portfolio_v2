@@ -1,5 +1,5 @@
 <template>
-    <div class="project-beginning content-con appearing-element-parent-wrapper-container">
+    <div class="project-beginning content-con">
         <h2>Project Beginnings</h2>
 
         <h3>{{ caseStudyInfo.proj_name }}</h3>
