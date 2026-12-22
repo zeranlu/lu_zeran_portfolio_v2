@@ -5,7 +5,7 @@
             
             <p class="appearing-element">{{ caseStudyInfo.retrospective.proj_retro_summary }}</p>
 
-            <ul class="case-study-list-ul grid-con">
+            <ul class="case-study-list-ul grid-con appearing-element-group">
                 <li class="case-study-list-li s-col-span-4 m-col-span-2 l-col-span-4 appearing-element"
                     v-for="metric in caseStudyInfo.metrics"
                     :key="metric.success_metric_id">

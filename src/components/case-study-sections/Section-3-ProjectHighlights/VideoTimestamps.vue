@@ -13,7 +13,7 @@
                 <div class="video-chapters-wrapper">
                     <h5>Project Highlights for {{ caseStudyInfo.proj_name }}</h5>
 
-                    <ul class="case-study-list-ul">
+                    <ul class="case-study-list-ul appearing-element-group">
                         <li class="case-study-list-li appearing-element"
                             v-for="highlight in caseStudyInfo.highlights"
                             :key="highlight.proj_highlight_id">

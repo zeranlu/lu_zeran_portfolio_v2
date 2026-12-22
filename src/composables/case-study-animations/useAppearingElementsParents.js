@@ -1,9 +1,9 @@
 import { gsap } from 'gsap';
 
-export function useAppearingElementsParents() {
+export function useAppearingElementsParents(section) {
     const tl = gsap.timeline();
 
-    document.querySelectorAll('.appearing-element-parent-wrapper').forEach((parentWrapper) => {
+    section.querySelectorAll('.appearing-element-parent-wrapper').forEach((parentWrapper) => {
         tl.from(parentWrapper.querySelectorAll('.appearing-element-parent'), {
             opacity: 0,
             x: -20,
