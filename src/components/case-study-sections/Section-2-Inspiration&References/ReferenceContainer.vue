@@ -5,7 +5,7 @@
             <h4 class="case-study-h4">Project Inspirations</h4>
 
             <ul class="case-study-list-ul grid-con appearing-element-group">
-                <li class="case-study-list-li col-span-1 m-col-span-2 l-col-span-3 appearing-element"
+                <li class="case-study-list-li s-col-span-1 m-col-span-2 l-col-span-3 appearing-element"
                     v-for="reference in caseStudyInfo.references"
                     :key="reference.proj_reference_id">
                     <button class="case-study-button"
@@ -15,7 +15,7 @@
                         <img :src="reference.proj_reference_thumbnail" :alt="`Reference image 1 for ${reference.proj_reference}`"> 
                     </button>
 
-                    <span class="reference-card-con hidden-text"
+                    <span class="reference-card-con reveal-text"
                     v-for="detail in reference.details"
                     :key="detail.proj_reference_id"
                     v-show="reference.open">

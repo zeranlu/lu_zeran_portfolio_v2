@@ -2,7 +2,7 @@
     <div class="case-study-content-con grid-con appearing-element-parent-wrapper">
         <div class="case-study-content-wrapper s-col-span-4 m-col-span-3 l-col-span-8 appearing-element-parent">
             <YouTubeEmbed
-                class="youTubeEmbed-con appearing-element"
+                class="youtube-embed-con appearing-element"
                 ref="youTubeEmbedRef"
                 :youTubeVideoId="caseStudyInfo.proj_video_id"
                 :youTubeTitle="`Youtube video of ${caseStudyInfo.proj_name}`">
@@ -22,7 +22,7 @@
                                 {{ highlight.proj_highlight }}
                             </button>
                             
-                            <span class="hidden-text"
+                            <span class="reveal-text"
                                 v-show="highlight.open">
                                 {{ highlight.proj_highlight_summary }}
                             </span>
