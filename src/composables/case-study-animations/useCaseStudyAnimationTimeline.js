@@ -17,4 +17,8 @@ export function useCaseStudyAnimationTimeline() {
             }
         });
 
+        tl.add(useAppearingElementsParentsWrappers(section));
+        tl.add(useAppearingElementsParents(section));
+        tl.add(useAppearingElements(section));
+    })
 }
