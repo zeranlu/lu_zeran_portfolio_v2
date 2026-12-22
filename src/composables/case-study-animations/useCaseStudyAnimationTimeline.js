@@ -7,6 +7,8 @@ import { useAppearingElementsParentsWrappers } from '@/composables/case-study-an
 
 export function useCaseStudyAnimationTimeline() {
     gsap.registerPlugin(ScrollTrigger);
+
+    ScrollTrigger.killAll();
     
     document.querySelectorAll('.content-con').forEach((section) => {
         const tl = gsap.timeline({
