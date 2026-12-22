@@ -10,6 +10,11 @@ export function useCaseStudyAnimationTimeline() {
     
     document.querySelectorAll('.content-con').forEach((section) => {
         const tl = gsap.timeline({
+            scrollTrigger: {
+                trigger: section,
+                start: 'bottom bottom',
+                markers: true            
+            }
         });
 
 }
