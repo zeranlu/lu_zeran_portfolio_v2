@@ -1,6 +1,6 @@
 <template>
-    <div class="case-study-content-wrapper s-col-span-4 m-col-span-3 l-col-span-6 grid-con appearing-element-parent-wrapper">
-        <div class="appearing-element-parent col-span-full">
+    <div class="case-study-content-wrapper s-col-span-4 m-col-span-3 l-col-span-6 grid-con appearing-element-parent">
+        <div class="col-span-full">
             <h4 class="case-study-h4">Project Criticism</h4>
             
             <div class="appearing-element">

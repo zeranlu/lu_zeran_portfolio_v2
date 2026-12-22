@@ -1,6 +1,6 @@
 <template>
-    <div class="case-study-content-wrapper s-col-span-4 m-col-span-3 l-col-span-6 grid-con appearing-element-parent-wrapper">
-        <div class="limitations-specs-wrapper s-col-span-2 m-col-span-3 l-col-span-6 appearing-element-parent">
+    <div class="case-study-content-wrapper s-col-span-4 m-col-span-3 l-col-span-6 grid-con appearing-element-parent">
+        <div class="limitations-specs-wrapper s-col-span-2 m-col-span-3 l-col-span-6">
             <h4 class="case-study-h4">Project Specs</h4>
 
             <ul class="case-study-list-ul">
@@ -18,7 +18,7 @@
             </ul>
         </div>
 
-        <div class="limitations-goals-wrapper s-col-span-2 m-col-span-3 l-col-span-6 appearing-element-parent">
+        <div class="limitations-goals-wrapper s-col-span-2 m-col-span-3 l-col-span-6">
             <h4 class="case-study-h4">Personal Goals</h4>
 
             <ul class="case-study-list-ul">
