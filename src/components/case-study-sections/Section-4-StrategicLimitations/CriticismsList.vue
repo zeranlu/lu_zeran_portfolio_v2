@@ -7,7 +7,7 @@
                 <p>{{ caseStudyInfo.retrospective.proj_personal_review }}</p>
             </div>
                 
-            <ul class="case-study-list-ul">
+            <ul class="case-study-list-ul appearing-element-group">
                 <li class="case-study-list-li appearing-element"
                     v-for="criticism in caseStudyInfo.criticisms"
                     :key="criticism.proj_criticism_id">

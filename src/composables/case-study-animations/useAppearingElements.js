@@ -1,4 +1,3 @@
-import { onMounted, onUnmounted } from 'vue';
 import { gsap } from 'gsap';
 
 export function useAppearingElements(section) {

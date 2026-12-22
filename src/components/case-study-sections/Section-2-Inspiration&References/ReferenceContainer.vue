@@ -4,7 +4,7 @@
 
             <h4 class="case-study-h4">Project Inspirations</h4>
 
-            <ul class="case-study-list-ul grid-con">
+            <ul class="case-study-list-ul grid-con appearing-element-group">
                 <li class="case-study-list-li col-span-1 m-col-span-2 l-col-span-3 appearing-element"
                     v-for="reference in caseStudyInfo.references"
                     :key="reference.proj_reference_id">
