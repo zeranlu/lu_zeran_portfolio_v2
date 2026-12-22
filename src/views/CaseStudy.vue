@@ -72,7 +72,7 @@
 </template>
 
 <script setup>
-    import { ref, onMounted, nextTick, watch, computed } from 'vue'
+    import { ref, onMounted, onUnmounted, nextTick, watch, computed } from 'vue'
     import { useRoute } from 'vue-router'
     // import BreakPoints from '@/components/case-studies-page/BreakPoints.vue'
     import { useParallax } from '@/composables/useParallax'
@@ -144,6 +144,10 @@
 
     onMounted(async () => {
         await getCaseStudyInfo()
+    })
+
+    onUnmounted(async () => {
+        ScrollTrigger.killAll();
     })
 </script>
 
