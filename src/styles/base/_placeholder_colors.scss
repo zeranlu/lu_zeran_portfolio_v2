@@ -1,0 +1,51 @@
+@use '../abstracts' as a;
+
+// PLACEHOLDER COLOURS
+.case-study-content-con {
+    background-color: red;
+}
+
+.case-study-content-wrapper {
+    background-color: blue;
+    border: 2px solid black;
+}
+
+.case-study-list-ul {
+    background-color: green;
+}
+
+.case-study-list-li {
+    background-color: yellow;
+}
+
+.video-player-con {
+    background-color: turquoise;
+}
+
+.video-player-wrapper {
+    background-color: maroon;
+}
+
+.content-con {
+    background-color: a.$color5;
+}
+
+.parallax-con {
+    background-color: red;
+}
+
+.transition-div {
+    background-color: pink;
+}
+
+.highlight {
+    &::after {
+        background-color: a.$color3;
+    }
+}
+
+.project-card-a:hover {
+    h3, p {
+        background-color: a.$color4;
+    }
+}

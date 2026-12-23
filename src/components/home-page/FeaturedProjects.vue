@@ -93,7 +93,6 @@
 
         h3, p {
             transform: translateX(1rem);
-            background-color: a.$color4;
         }
 
         img {
