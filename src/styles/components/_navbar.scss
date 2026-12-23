@@ -61,24 +61,6 @@ header.slide-up {
     transition: a.$transition;
 }
 
-.slide-out {
-    animation: slide-out 0.25s forwards;
-}
-
-.slide-back {
-    animation: slide-back 0.25s forwards;
-}
-
-@keyframes slide-out {
-    0% {right:-100%;}
-    100% {right: 0%}
-}
-
-@keyframes slide-back {
-    0% {right: 0%;}
-    100% {right: -100%}
-}
-
 // MOBILE STYLING
 
 @media screen and (max-width: 767px) {
