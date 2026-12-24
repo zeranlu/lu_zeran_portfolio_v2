@@ -111,7 +111,7 @@
             isLoading.value = false
 
             await nextTick()
-            runParallax()
+            // runParallax()
             useCaseStudyAnimationTimeline()
 
         } catch (err) {
