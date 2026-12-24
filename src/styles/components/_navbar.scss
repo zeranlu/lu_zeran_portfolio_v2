@@ -14,7 +14,7 @@ header {
     box-shadow: a.$shadow;
 }
 
-header.slideUp {
+header.slide-up {
     transform: translateY(-100%);
 }
 
@@ -42,41 +42,23 @@ header.slideUp {
     }
 }
 
-.hamburger.X span:nth-child(1) {
+.hamburger.is-open span:nth-child(1) {
     transform: rotate(45deg);
     top: 12.5px;
     position: absolute;
     transition: a.$transition;
 }
 
-.hamburger.X span:nth-child(2) {
+.hamburger.is-open span:nth-child(2) {
     opacity: 0;
     transition: a.$transition;
 }
 
-.hamburger.X span:nth-child(3) {
+.hamburger.is-open span:nth-child(3) {
     transform: rotate(-45deg);
     top: 12.5px;
     position: absolute;
     transition: a.$transition;
-}
-
-.slide-out {
-    animation: slide-out 0.25s forwards;
-}
-
-.slide-back {
-    animation: slide-back 0.25s forwards;
-}
-
-@keyframes slide-out {
-    0% {right:-100%;}
-    100% {right: 0%}
-}
-
-@keyframes slide-back {
-    0% {right: 0%;}
-    100% {right: -100%}
 }
 
 // MOBILE STYLING
@@ -170,7 +152,7 @@ header.slideUp {
         cursor: pointer;
     }
 
-    .dropdown-nav {
+    .dropdown-ul {
         display: flex;
         flex-direction: column;
         width: 200%;
@@ -187,7 +169,7 @@ header.slideUp {
         transition: a.$transition;
     }
 
-    .nav-dropdown:hover .dropdown-nav {
+    .nav-dropdown:hover .dropdown-ul {
         opacity: 1;
         transform: translateX(-50%) translateY(0);
     }

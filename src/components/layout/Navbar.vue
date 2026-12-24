@@ -1,7 +1,7 @@
 <template>
-    <header :class="{ 'slideUp': headerHidden }">
+    <header :class="{ 'slide-up': headerHidden }">
         <!-- hamburger menu -->
-        <button class="hamburger" :class="{ 'X': navOpen }" @click="toggleNav">
+        <button class="hamburger" :class="{ 'is-open': navOpen }" @click="toggleNav">
             <span class="hamburger-line"></span>
             <span class="hamburger-line"></span>
             <span class="hamburger-line"></span>
@@ -35,7 +35,7 @@
                         Case Studies
                     </RouterLink>
 
-                    <ul class="dropdown-nav">
+                    <ul class="dropdown-ul">
 
                         <li class="dropdown-li" v-for="caseStudy in caseStudies" :key="caseStudy.case_study_id">
                             <RouterLink class="dropdown-a" :to="`/case-studies/${caseStudy.case_study_id}`">

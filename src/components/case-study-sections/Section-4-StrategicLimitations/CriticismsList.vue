@@ -16,7 +16,7 @@
                         {{ criticism.proj_criticism }}
                     </button>
 
-                    <span class="hidden-text"
+                    <span class="reveal-text"
                         v-show="criticism.open">
                         {{ criticism.proj_criticism_expanded }}
                     </span>

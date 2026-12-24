@@ -12,7 +12,7 @@
                         {{ spec.proj_spec }}
                     </button>
                     
-                    <span class="hidden-text"
+                    <span class="reveal-text"
                         v-show="spec.open">{{ spec.proj_spec_expanded }}
                     </span>
                 </li>
@@ -31,7 +31,7 @@
                         {{ goal.personal_goal }}
                     </button>
 
-                    <span class="hidden-text"
+                    <span class="reveal-text"
                         v-show="goal.open">{{ goal.personal_goal_expanded }}
                     </span>
                 </li>

@@ -9,64 +9,44 @@
         <div v-if="error">{{ error }}</div>
 
         <section class="case-study-section" v-if="!isLoading && !error && caseStudyInfo">
-
             <template
                 v-if="caseStudyInfo.goals.length || caseStudyInfo.specs.length">
-
                 <!-- <BreakPoints :breakPoint="breakPoints[0]" /> -->
-
                 <div class="parallax-con">
                     <ProjectBeginnings :caseStudyInfo="caseStudyInfo" />
                 </div>
-
             </template>
-
             <template
                 v-if="caseStudyInfo.references.length">
-
                 <!-- <BreakPoints :breakPoint="breakPoints[1]" /> -->
-
                 <div class="parallax-con">
                     <InspirationAndReferences :caseStudyInfo="caseStudyInfo" />
                 </div>
-
             </template>
-
             <template
                 v-if="caseStudyInfo.highlights.length">
-
                 <!-- <BreakPoints :breakPoint="breakPoints[2]" /> -->
-                
                 <div class="parallax-con">
                     <ProjectHighlights :caseStudyInfo="caseStudyInfo" />
                 </div>
-
             </template>
-
             <template
                 v-if="caseStudyInfo.retrospective || caseStudyInfo.criticisms.length || caseStudyInfo.goals.length || caseStudyInfo.specs.length">
-
                 <!-- <BreakPoints :breakPoint="breakPoints[3]" /> -->
-
                 <div class="parallax-con">
                     <StrategicLimitations :caseStudyInfo="caseStudyInfo" />
                 </div>
-
             </template>
-
             <template
                 v-if="caseStudyInfo.retrospective || caseStudyInfo.metrics.length">
-    
                 <!-- <BreakPoints :breakPoint="breakPoints[4]" /> -->
-
                 <div class="parallax-con">
                     <ProjectRetrospective :caseStudyInfo="caseStudyInfo" />
                 </div>
-                
             </template>
-
-            <!-- <BreakPoints :breakPoint="breakPoints[5]" /> -->
-
+            <template>
+                <!-- <BreakPoints :breakPoint="breakPoints[5]" /> -->
+            </template>
         </section>
     </div>
 </template>
@@ -131,7 +111,7 @@
             isLoading.value = false
 
             await nextTick()
-            runParallax()
+            // runParallax()
             useCaseStudyAnimationTimeline()
 
         } catch (err) {
@@ -154,14 +134,5 @@
 
 <style lang="scss">
     @use "../styles/abstracts" as a;
-    
-    .case-study-img-con {
-        width: 80%;
-        margin: auto;
-    }
 
-    .case-study-img {
-        object-fit: contain;
-        width: 100%;
-    }
 </style>

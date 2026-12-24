@@ -1,0 +1,46 @@
+@use '../abstracts' as a;
+
+// PLACEHOLDER COLOURS
+.case-study-content-con {
+    background-color: a.$color1;
+}
+
+.case-study-content-wrapper {
+    background-color: a.$color2;
+}
+
+.case-study-list-ul {
+    background-color: a.$color3;
+}
+
+.case-study-list-li {
+    background-color: a.$color4;
+}
+
+.video-player-con {
+    background-color: a.$color1;
+}
+
+.video-player-wrapper {
+    background-color: a.$color1;
+}
+
+.parallax-con {
+    background-color: transparent;
+}
+
+.transition-div {
+    background-color: a.$color2;
+}
+
+.highlight {
+    &::after {
+        background-color: a.$color3;
+    }
+}
+
+.project-card-a:hover {
+    h3, p {
+        background-color: a.$color4;
+    }
+}
