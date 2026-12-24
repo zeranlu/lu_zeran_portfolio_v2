@@ -7,6 +7,8 @@ body {
     padding: 0;
     color: a.$text-color;
     overflow-x: hidden;
+    // Navbar Compensation
+    padding-top: 12.5vh;
 }
 
 nav, ul, li, a {
