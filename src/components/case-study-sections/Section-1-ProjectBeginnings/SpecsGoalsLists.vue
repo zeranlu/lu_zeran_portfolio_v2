@@ -33,10 +33,13 @@
                         @click="goal.open = !goal.open">
                         {{ goal.personal_goal }}
                     </button>
-
-                    <span class="reveal-text"
-                        v-show="goal.open">{{ goal.personal_goal_expanded }}
-                    </span>
+                    
+                    <Transition name="reveal">
+                        <div class="reveal-con" v-show="goal.open">
+                            <span class="reveal-text">{{ goal.personal_goal_expanded }}
+                            </span>
+                        </div>
+                    </Transition>
                 </li>
             </ul>
         </div>
