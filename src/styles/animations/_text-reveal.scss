@@ -1,0 +1,23 @@
+@use '../abstracts' as a;
+
+.reveal-text {
+    display: block;
+    text-align: left;
+    overflow: hidden;
+    min-height: 0;
+}
+
+.reveal-con {
+    display: grid;
+    grid-template-rows: 1fr;
+}
+
+.reveal-enter-active, .reveal-leave-active {
+    transition: all a.$transition;
+}
+
+.reveal-enter-from, .reveal-leave-to {
+    opacity: 0;
+    transform: translateY(2em);
+    grid-template-rows: 0fr;
+}
