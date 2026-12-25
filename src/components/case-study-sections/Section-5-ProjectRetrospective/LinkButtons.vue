@@ -1,6 +1,6 @@
 <template>
-    <div class="case-study-content-con grid-con appearing-element-parent-wrapper">
-        <div class="case-study-content-wrapper col-span-full appearing-element-parent">
+    <div class="content-wrapper grid-con appearing-element-parent-wrapper">
+        <div class="content-box col-span-full appearing-element-parent">
             <div class="retro-button-con">
                 <a :href="caseStudyInfo.retrospective.proj_link_github"
                     v-if="caseStudyInfo.retrospective.proj_link_github"
