@@ -1,5 +1,5 @@
 <template>
-    <div class="case-study-content-con grid-con appearing-element-parent-wrapper">
+    <div class="content-wrapper grid-con appearing-element-parent-wrapper">
         <div class="content-box col-span-full appearing-element-parent">
 
             <h4 class="case-study-h4">Project Inspirations</h4>

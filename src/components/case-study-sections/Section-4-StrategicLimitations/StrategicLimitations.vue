@@ -3,7 +3,7 @@
 
         <h2>Strategic Limitations</h2>
         
-        <div class="case-study-content-con grid-con appearing-element-parent-wrapper">
+        <div class="content-wrapper grid-con appearing-element-parent-wrapper">
             <CompactLists :caseStudyInfo="caseStudyInfo" />
 
             <CriticismsList :caseStudyInfo="caseStudyInfo" />

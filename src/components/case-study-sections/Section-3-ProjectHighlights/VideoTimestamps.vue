@@ -1,5 +1,5 @@
 <template>
-    <div class="case-study-content-con grid-con appearing-element-parent-wrapper">
+    <div class="content-wrapper grid-con appearing-element-parent-wrapper">
         <div class="content-box s-col-span-4 m-col-span-3 l-col-span-8 appearing-element-parent">
             <YouTubeEmbed
                 class="youtube-embed-con appearing-element"
