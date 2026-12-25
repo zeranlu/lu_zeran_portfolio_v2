@@ -1,2 +1,10 @@
 @use '../abstracts' as a;
 
+.reveal-enter-active, .reveal-leave-active {
+    transition: all a.$transition;
+}
+
+.reveal-enter-from, .reveal-leave-to {
+    opacity: 0;
+    transform: translateY(10px);
+}
