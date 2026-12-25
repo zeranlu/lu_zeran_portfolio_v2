@@ -3,6 +3,8 @@
 .reveal-text {
     display: block;
     text-align: left;
+    overflow: hidden;
+    min-height: 0;
 }
 
 .reveal-con {
