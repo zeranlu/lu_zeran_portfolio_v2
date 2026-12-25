@@ -13,11 +13,11 @@
 }
 
 .reveal-enter-active, .reveal-leave-active {
-    transition: all 1s ease;
+    transition: all a.$transition;
 }
 
 .reveal-enter-from, .reveal-leave-to {
     opacity: 0;
-    transform: translateY(10px);
+    transform: translateY(2em);
     grid-template-rows: 0fr;
 }
