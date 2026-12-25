@@ -1,5 +1,5 @@
 <template>
-    <div class="case-study-content-wrapper s-col-span-4 m-col-span-3 l-col-span-6 grid-con appearing-element-parent">
+    <div class="content-box s-col-span-4 m-col-span-3 l-col-span-6 grid-con appearing-element-parent">
         <div class="limitations-specs-wrapper s-col-span-2 m-col-span-3 l-col-span-6">
             <h4 class="case-study-h4">Project Specs</h4>
 

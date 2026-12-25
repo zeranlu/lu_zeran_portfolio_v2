@@ -1,6 +1,6 @@
 <template>
     <div class="case-study-content-con appearing-element-parent-wrapper grid-con">
-        <div class="case-study-content-wrapper appearing-element-parent col-span-full m-col-span-3 l-col-span-6">
+        <div class="content-box appearing-element-parent col-span-full m-col-span-3 l-col-span-6">
             <h4 class="case-study-h4">Project Specs</h4>
 
             <ul class="case-study-list-ul appearing-element-group">
@@ -19,7 +19,7 @@
             </ul>
         </div>
 
-        <div class="case-study-content-wrapper appearing-element-parent col-span-full m-col-span-3 l-col-span-6">
+        <div class="content-box appearing-element-parent col-span-full m-col-span-3 l-col-span-6">
             <h4 class="case-study-h4">Personal Goals</h4>
 
             <ul class="case-study-list-ul appearing-element-group">

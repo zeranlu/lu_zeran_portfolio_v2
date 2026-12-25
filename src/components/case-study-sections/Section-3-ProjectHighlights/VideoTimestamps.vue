@@ -1,6 +1,6 @@
 <template>
     <div class="case-study-content-con grid-con appearing-element-parent-wrapper">
-        <div class="case-study-content-wrapper s-col-span-4 m-col-span-3 l-col-span-8 appearing-element-parent">
+        <div class="content-box s-col-span-4 m-col-span-3 l-col-span-8 appearing-element-parent">
             <YouTubeEmbed
                 class="youtube-embed-con appearing-element"
                 ref="youTubeEmbedRef"
@@ -8,7 +8,7 @@
                 :youTubeTitle="`Youtube video of ${caseStudyInfo.proj_name}`">
             </YouTubeEmbed>
         </div>
-        <div class="case-study-content-wrapper s-col-span-4 m-col-span-3 l-col-span-4 appearing-element-parent">
+        <div class="content-box s-col-span-4 m-col-span-3 l-col-span-4 appearing-element-parent">
             <div class="video-chapters-con">
                 <div class="video-chapters-wrapper">
                     <h5>Project Highlights for {{ caseStudyInfo.proj_name }}</h5>
