@@ -13,9 +13,11 @@
                     </button>
                     
                     <Transition name="reveal">
-                        <span class="reveal-text"
-                            v-show="spec.open">{{ spec.proj_spec_expanded }}
-                        </span>
+                        <div class="reveal-con">
+                            <span class="reveal-text"
+                                v-show="spec.open">{{ spec.proj_spec_expanded }}
+                            </span>
+                        </div>
                     </Transition>
                 </li>
             </ul>
