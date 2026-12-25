@@ -1,5 +1,10 @@
 @use '../abstracts' as a;
 
+.reveal-con {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
 .reveal-enter-active, .reveal-leave-active {
     transition: all a.$transition;
 }
