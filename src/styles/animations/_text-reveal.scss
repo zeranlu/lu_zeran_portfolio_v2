@@ -1,15 +1,21 @@
 @use '../abstracts' as a;
 
+.reveal-text {
+    display: block;
+    text-align: left;
+}
+
 .reveal-con {
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
 }
 
 .reveal-enter-active, .reveal-leave-active {
-    transition: all a.$transition;
+    transition: all 1s ease;
 }
 
 .reveal-enter-from, .reveal-leave-to {
     opacity: 0;
     transform: translateY(10px);
+    grid-template-rows: 0fr;
 }
