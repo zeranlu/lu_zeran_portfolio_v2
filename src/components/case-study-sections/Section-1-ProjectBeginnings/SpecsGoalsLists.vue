@@ -12,12 +12,9 @@
                         {{ spec.proj_spec }}
                     </button>
                     
-                    <Transition name="reveal">
-                        <div class="reveal-con" v-show="spec.open">
-                            <span class="reveal-text">{{ spec.proj_spec_expanded }}
-                            </span>
-                        </div>
-                    </Transition>
+                    <RevealText :open="spec.open">
+                        {{ spec.proj_spec_expanded }}
+                    </RevealText>
                 </li>
             </ul>
         </div>
@@ -33,7 +30,7 @@
                         @click="goal.open = !goal.open">
                         {{ goal.personal_goal }}
                     </button>
-                    
+
                     <Transition name="reveal">
                         <div class="reveal-con" v-show="goal.open">
                             <span class="reveal-text">{{ goal.personal_goal_expanded }}
