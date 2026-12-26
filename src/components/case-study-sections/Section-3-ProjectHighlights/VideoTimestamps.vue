@@ -21,11 +21,9 @@
                                 @click="highlight.open = !highlight.open; youTubeEmbedRef.seekTo(highlight.proj_highlight_start)">
                                 {{ highlight.proj_highlight }}
                             </button>
-                            
-                            <span class="reveal-text"
-                                v-show="highlight.open">
+                            <RevealText :open="highlight.open">
                                 {{ highlight.proj_highlight_summary }}
-                            </span>
+                            </RevealText>
                         </li>
                     </ul>
                 </div>
@@ -37,7 +35,7 @@
 <script setup>
     import { ref, onMounted } from 'vue'
     import { useYouTubeApi } from '@/composables/useYouTubeApi'
-
+    import RevealText from '@/components/shared/RevealText.vue'
     import YouTubeEmbed from '@/components/case-study-sections/Section-3-ProjectHighlights/YouTubeEmbed.vue'
     const props = defineProps({
         caseStudyInfo: Object
