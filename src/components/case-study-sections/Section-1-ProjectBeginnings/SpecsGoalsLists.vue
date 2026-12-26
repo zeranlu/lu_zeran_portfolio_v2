@@ -12,12 +12,9 @@
                         {{ spec.proj_spec }}
                     </button>
                     
-                    <Transition name="reveal">
-                        <div class="reveal-con" v-show="spec.open">
-                            <span class="reveal-text">{{ spec.proj_spec_expanded }}
-                            </span>
-                        </div>
-                    </Transition>
+                    <RevealText :open="spec.open">
+                        {{ spec.proj_spec_expanded }}
+                    </RevealText>
                 </li>
             </ul>
         </div>
@@ -34,9 +31,9 @@
                         {{ goal.personal_goal }}
                     </button>
 
-                    <span class="reveal-text"
-                        v-show="goal.open">{{ goal.personal_goal_expanded }}
-                    </span>
+                    <RevealText :open="goal.open">
+                        {{ goal.personal_goal_expanded }}
+                    </RevealText>
                 </li>
             </ul>
         </div>
@@ -44,6 +41,8 @@
 </template>
 
 <script setup>
+import RevealText from '@/components/shared/RevealText.vue';
+
     defineProps({
         caseStudyInfo: Object
     })

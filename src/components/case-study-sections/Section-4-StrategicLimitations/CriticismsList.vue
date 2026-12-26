@@ -15,11 +15,9 @@
                         @click="criticism.open = !criticism.open">
                         {{ criticism.proj_criticism }}
                     </button>
-
-                    <span class="reveal-text"
-                        v-show="criticism.open">
+                    <RevealText :open="criticism.open">
                         {{ criticism.proj_criticism_expanded }}
-                    </span>
+                    </RevealText>
                 </li>
             </ul>
         </div>
@@ -27,6 +25,7 @@
 </template>
 
 <script setup>
+    import RevealText from '@/components/shared/RevealText.vue'
     const props = defineProps({
         caseStudyInfo: Object
     })

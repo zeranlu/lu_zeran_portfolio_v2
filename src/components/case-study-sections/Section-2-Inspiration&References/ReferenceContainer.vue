@@ -15,19 +15,16 @@
                         <img :src="reference.proj_reference_thumbnail" :alt="`Reference image 1 for ${reference.proj_reference}`"> 
                     </button>
 
-                    <span class="reference-card-con reveal-text"
-                    v-for="detail in reference.details"
-                    :key="detail.proj_reference_id"
-                    v-show="reference.open">
-                        <div class="reference-card-box">
+                    <RevealText :open="reference.open">
+                        <div class="reference-card-con" v-for="detail in reference.details"
+                        :key="detail.proj_reference_id">
                             {{ detail.proj_reference_link }}
                             
                             {{ detail.proj_reference_explanation }}
 
                             {{ detail.proj_reference_video_link }}
                         </div>
-                    </span>
-
+                    </RevealText>
                 </li>
             </ul>
         </div>
@@ -35,6 +32,8 @@
 </template>
 
 <script setup>
+    import RevealText from '@/components/shared/RevealText.vue'
+
     defineProps({
         caseStudyInfo: Object
     })
