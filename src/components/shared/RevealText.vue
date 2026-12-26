@@ -3,7 +3,10 @@
 </template>
 
 <script setup>
+    defineProps({
+        open: Boolean
+    })
 </script>
 
-<style setup scoped lang="scss">
+<style scoped lang="scss">
 </style>
