@@ -31,12 +31,9 @@
                         {{ goal.personal_goal }}
                     </button>
 
-                    <Transition name="reveal">
-                        <div class="reveal-con" v-show="goal.open">
-                            <span class="reveal-text">{{ goal.personal_goal_expanded }}
-                            </span>
-                        </div>
-                    </Transition>
+                    <RevealText :open="goal.open">
+                        {{ goal.personal_goal_expanded }}
+                    </RevealText>
                 </li>
             </ul>
         </div>
