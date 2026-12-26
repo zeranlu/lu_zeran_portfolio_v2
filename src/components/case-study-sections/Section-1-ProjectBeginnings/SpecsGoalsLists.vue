@@ -47,6 +47,8 @@
 </template>
 
 <script setup>
+import RevealText from '@/components/shared/RevealText.vue';
+
     defineProps({
         caseStudyInfo: Object
     })
